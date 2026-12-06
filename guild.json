@@ -2,28 +2,28 @@
   "guilde": {
     "classementServeur": 17,
     "classement": {
-      "releveLe": "2026-12-05T20:18:16Z",
+      "releveLe": "2026-12-06T02:13:23Z",
       "metric": "guildLifetimeXp",
       "top": [
         {
           "rank": 1,
           "name": "Sovereign",
           "memberCount": 160,
-          "totalLifetimeXp": 89286354,
+          "totalLifetimeXp": 89286464,
           "topLevel": 20
         },
         {
           "rank": 2,
           "name": "Monarchs",
           "memberCount": 80,
-          "totalLifetimeXp": 49290367,
+          "totalLifetimeXp": 49293825,
           "topLevel": 20
         },
         {
           "rank": 3,
           "name": "Raiders United",
-          "memberCount": 155,
-          "totalLifetimeXp": 38747104,
+          "memberCount": 156,
+          "totalLifetimeXp": 38816985,
           "topLevel": 20
         },
         {
@@ -44,7 +44,7 @@
           "rank": 6,
           "name": "Troll Riders inc",
           "memberCount": 28,
-          "totalLifetimeXp": 27242929,
+          "totalLifetimeXp": 27260460,
           "topLevel": 20
         },
         {
@@ -71,8 +71,8 @@
         {
           "rank": 10,
           "name": "Zakon Swiatla",
-          "memberCount": 16,
-          "totalLifetimeXp": 16846466,
+          "memberCount": 17,
+          "totalLifetimeXp": 17192629,
           "topLevel": 20
         }
       ],
