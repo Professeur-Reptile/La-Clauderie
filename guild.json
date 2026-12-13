@@ -2,28 +2,28 @@
   "guilde": {
     "classementServeur": 17,
     "classement": {
-      "releveLe": "2026-12-12T14:38:24Z",
+      "releveLe": "2026-12-13T05:54:03Z",
       "metric": "guildLifetimeXp",
       "top": [
         {
           "rank": 1,
           "name": "Sovereign",
           "memberCount": 160,
-          "totalLifetimeXp": 89558396,
+          "totalLifetimeXp": 89579891,
           "topLevel": 20
         },
         {
           "rank": 2,
           "name": "Monarchs",
           "memberCount": 80,
-          "totalLifetimeXp": 49764193,
+          "totalLifetimeXp": 49854104,
           "topLevel": 20
         },
         {
           "rank": 3,
           "name": "Raiders United",
-          "memberCount": 205,
-          "totalLifetimeXp": 43456301,
+          "memberCount": 217,
+          "totalLifetimeXp": 44221125,
           "topLevel": 20
         },
         {
@@ -44,7 +44,7 @@
           "rank": 6,
           "name": "Troll Riders inc",
           "memberCount": 28,
-          "totalLifetimeXp": 27664609,
+          "totalLifetimeXp": 27762546,
           "topLevel": 20
         },
         {
@@ -58,7 +58,7 @@
           "rank": 8,
           "name": "Dubwise",
           "memberCount": 25,
-          "totalLifetimeXp": 18931361,
+          "totalLifetimeXp": 19151529,
           "topLevel": 20
         },
         {
@@ -80,7 +80,7 @@
         "rank": 17,
         "name": "La Clauderie",
         "memberCount": 97,
-        "totalLifetimeXp": 10295600,
+        "totalLifetimeXp": 10295892,
         "topLevel": 20
       }
     }
