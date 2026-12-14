@@ -1,55 +1,922 @@
 {
- "generated": "2026-12-06T13:52:19Z",
+ "generated": "2026-12-14T10:09:27Z",
  "base_tag": "v0.45.8",
  "version": "v0.45.9",
  "branch": "release/v0.45.9",
  "declared_version": "0.45.8",
  "imminent": false,
- "commits": 0,
- "shown": 0,
- "last_commit": "2026-11-05T16:22:23+13:00",
+ "commits": 232,
+ "shown": 123,
+ "last_commit": "2026-12-14T21:19:55+13:00",
  "sections": [
   {
    "key": "classes",
    "icon": "⚔️",
    "fr": "Classes & sorts",
    "en": "Classes & spells",
-   "items": []
+   "items": [
+    {
+     "h": "564fb04c",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Durgan's duel ring stands as a runic energy wall",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "0ad60a1e",
+     "kind": "feat",
+     "scope": "mage",
+     "text": "Rework Rimeneedle into a Winter's Chill setup spell",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "193edb9a",
+     "kind": "feat",
+     "scope": "mage",
+     "text": "Give Rimeneedle a token hit on a 2.2 sec cast",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "e4ae9f2d",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Tholaris copies wear his cast bar too",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "01fd8234",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Refund the summon cooldown when no one is moved",
+     "date": "2026-11-17"
+    }
+   ]
   },
   {
    "key": "metiers",
    "icon": "🔨",
    "fr": "Métiers & récolte",
    "en": "Professions & gathering",
-   "items": []
+   "items": [
+    {
+     "h": "ea98869c",
+     "kind": "feat",
+     "scope": "professions",
+     "text": "Make Crucible Perfecting worth its cost",
+     "date": "2026-12-01"
+    },
+    {
+     "h": "af890314",
+     "kind": "fix",
+     "scope": "loot",
+     "text": "Queue a Harvest press that lands during a status refresh",
+     "date": "2026-11-23"
+    },
+    {
+     "h": "262ada6d",
+     "kind": "fix",
+     "scope": "professions",
+     "text": "Refuse tool recharge when the material is locked",
+     "date": "2026-11-04"
+    }
+   ]
   },
   {
    "key": "donjons",
    "icon": "🐉",
    "fr": "Donjons, failles & boss",
    "en": "Dungeons, rifts & bosses",
-   "items": []
+   "items": [
+    {
+     "h": "095c6371",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Render target portraits for the boss kit adds",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "ccfce126",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Forge the Band of Transcendence through race quests",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "f2501f23",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Tholaris summons a void reflection of every player",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "6895f636",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Build the Riftforged Band end to end",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "9c007720",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Rewrite the Riftwright greeting for the Riftforged Band",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "da9cfa4d",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Riftforged Band foundation: ids, gem table and item defs",
+     "date": "2026-12-11"
+    },
+    {
+     "h": "50249d1e",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Riftforged Band instance mint, rebuild and load sanitizer",
+     "date": "2026-12-11"
+    },
+    {
+     "h": "e43aa639",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Reward the duel, free the skeleton, cap kits at five players",
+     "date": "2026-12-10"
+    },
+    {
+     "h": "d825f738",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Judge a thrown duel by activity, not damage",
+     "date": "2026-12-10"
+    },
+    {
+     "h": "beb4b8ef",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Standing tentacles, held corruption, boss Claw, closed duel ring",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "603b1d43",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Mavrok's Cinder Hail, meteors and a safe shelter",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "9630fcc6",
+     "kind": "feat",
+     "scope": "render",
+     "text": "Light the dark rift boss floors and the Depthmaw's arms",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "7570d716",
+     "kind": "feat",
+     "scope": "dev",
+     "text": "Add /dev riftboss to reach a kit boss floor",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "22201319",
+     "kind": "feat",
+     "scope": "render",
+     "text": "AAA VFX for the ranked-rift boss kits",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "0a4719e6",
+     "kind": "feat",
+     "scope": "hud",
+     "text": "Extra action button, duel frame and rift boss names",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "8cb1db54",
+     "kind": "feat",
+     "scope": "render",
+     "text": "Polish rift kit VFX after playtest captures",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "5d07a572",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Rank-gated kits for Kaelvyr, Zhyra, Ossenth and Mavrok",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "34fd8362",
+     "kind": "feat",
+     "scope": "render",
+     "text": "Raid-quality VFX for the phase-2 rift boss kits",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "5344e26e",
+     "kind": "feat",
+     "scope": "render",
+     "text": "AAA pass on the ranked-rift boss kit VFX",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "1fa406e9",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Second mechanics and playtest fixes for the rift boss kits",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "14dfbc5d",
+     "kind": "feat",
+     "scope": "render",
+     "text": "AAA kit VFX for the rift boss second mechanics",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "7a6bfda9",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Ranked-rift boss kits sim core and rift-only boss names",
+     "date": "2026-12-07"
+    },
+    {
+     "h": "839be244",
+     "kind": "feat",
+     "scope": "ui",
+     "text": "Call heroic and raid lockouts loot lockouts",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "529575a3",
+     "kind": "feat",
+     "scope": "deeds",
+     "text": "Give the helper titles the heroic Nythraxis crest",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "ab90654a",
+     "kind": "feat",
+     "scope": "rift",
+     "text": "Cap S-rank rifts at 3 floors",
+     "date": "2026-11-13"
+    },
+    {
+     "h": "fc68c77d",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Close release parity and browser regressions",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "6a43079a",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Update generated quest reward contracts",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "4c733953",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Clear three render and HUD guard hits in the boss kits",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "7a92bedf",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Close QA findings on the band rework",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "1f753c48",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Keep forge integration within v0.45.9 coordinator budgets",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "0c933357",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Cap the reflection collapse late, walk reflections, fresh duelists",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "39e17bcc",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Show item and quest names in the raid warning banner",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "30313592",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Close the band buyback double and treat band stats as derived",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "16d6ae50",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Close review findings on the Riftforged Band",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "0c41fe11",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Make a band sale final and gate transmute on Jewelcrafting",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "16ba78e7",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "The Riftforged Band can no longer be vendor-sold",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "4c1d333d",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Learned transmute patterns work forever",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "b1347e7b",
+     "kind": "fix",
+     "scope": "render",
+     "text": "Flood temple-kit rift floors in abyssal water",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "8f93a479",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Tholaris drops void shards from B and mirrors in the corners",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "80b04dda",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Mavrok's heat discharge always vents past its minimum",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "d8d0f227",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Krellun's tentacles wear the rift name Depthmaw Tentacle",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "a5167970",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Harden kit teardown for players leaving mid-mechanic",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "d06842d0",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Keep the capture script out of the CI screenshot cone",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "5c4cef82",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Keep Zhyra on the ceiling over a raised boss floor",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "375551fe",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Cap the solo heart hurl and settle kit edge cases",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "c03a135f",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Cap every rift run at five players at once",
+     "date": "2026-12-07"
+    },
+    {
+     "h": "f035aff9",
+     "kind": "fix",
+     "scope": "loot",
+     "text": "Thin boss items only by the helper share, never by group size",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "48a12345",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Send the rift floor when a rez lands a ghost on it",
+     "date": "2026-11-29"
+    },
+    {
+     "h": "4c212f1d",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Never land an accepted rez on a torn-down rift floor",
+     "date": "2026-11-29"
+    },
+    {
+     "h": "1bc45191",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Land a rez only on the player's own live rift floor",
+     "date": "2026-11-29"
+    },
+    {
+     "h": "ca5585c3",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Raise the S-rank legendary drop rate to 2.3%",
+     "date": "2026-11-13"
+    },
+    {
+     "h": "48c29300",
+     "kind": "fix",
+     "scope": "rift",
+     "text": "Keep the S lockpick cache payout at its pre-cap value",
+     "date": "2026-11-13"
+    },
+    {
+     "h": "2c1a4836",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Credit repeat Gravewyrm clears using owning dungeon",
+     "date": "2026-11-01"
+    }
+   ]
   },
   {
    "key": "monde",
    "icon": "🗺️",
    "fr": "Monde & quêtes",
    "en": "World & quests",
-   "items": []
+   "items": [
+    {
+     "h": "abeb8b51",
+     "kind": "fix",
+     "scope": "pet",
+     "text": "Stop pets pulling mobs during the glider quest run",
+     "date": "2026-11-17"
+    },
+    {
+     "h": "b384047c",
+     "kind": "fix",
+     "scope": "vendor",
+     "text": "Charge faction marks once per copy on count buys",
+     "date": "2026-10-12"
+    }
+   ]
   },
   {
    "key": "guilde",
    "icon": "🏰",
    "fr": "Guilde & social",
    "en": "Guild & social",
-   "items": []
+   "items": [
+    {
+     "h": "6a6d0292",
+     "kind": "feat",
+     "scope": "chat",
+     "text": "Link the exact item copy, resolved from the sender's bags",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "1d357072",
+     "kind": "feat",
+     "scope": "chat",
+     "text": "Teach new players how to pick a chat channel",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "4dfba0c3",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Resolve item links on a line sticky to guild or officer",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "142e5af9",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Never show whose entity a linked copy is bound to",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "95c6c4ce",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Clamp a stray [[ like any other character",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "68f00d49",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Keep the Band of Transcendence name on chat item links",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "4fd9c8d4",
+     "kind": "fix",
+     "scope": "hud",
+     "text": "Seat the extra action buttons above the chat box",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "b7249340",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Tighten channel teaching after review",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "35e214c8",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Keep switch confirmations visible; refresh screenshots",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "13444650",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Only an active battleground match allows a /bg switch",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "08985816",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Mount the channel label beside the input; tighten /channels",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "5044b427",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Print the first-Say tip after the player's own line",
+     "date": "2026-12-07"
+    },
+    {
+     "h": "fec39800",
+     "kind": "fix",
+     "scope": "chat",
+     "text": "Wait for social state before latching join hints",
+     "date": "2026-12-07"
+    },
+    {
+     "h": "c70f07c8",
+     "kind": "fix",
+     "scope": "social",
+     "text": "Show a logging-out player offline to friends and guild",
+     "date": "2026-12-01"
+    },
+    {
+     "h": "fd30dbac",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Stop the unprompted card-locked popup on party changes",
+     "date": "2026-11-12"
+    },
+    {
+     "h": "b9bba5b5",
+     "kind": "fix",
+     "scope": "gm",
+     "text": "A /visible off GM reads offline to friends, guild and name lookups",
+     "date": "2026-11-04"
+    }
+   ]
   },
   {
    "key": "confort",
    "icon": "⚙️",
    "fr": "Confort & technique",
    "en": "Comfort & technical",
-   "items": []
+   "items": [
+    {
+     "h": "0406f822",
+     "kind": "feat",
+     "scope": "rifts",
+     "text": "Rework Voidsong into a legendary healing mace",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "e0cc0722",
+     "kind": "feat",
+     "scope": "ui",
+     "text": "Tooltip use lines for the Riftforged Band reagents",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "249f144b",
+     "kind": "feat",
+     "scope": "factions",
+     "text": "Discount Cartographer's Ink by standing, stack maps to 20",
+     "date": "2026-12-11"
+    },
+    {
+     "h": "cccc34f1",
+     "kind": "feat",
+     "scope": "treasure",
+     "text": "Switch the followed map every 10 minutes, say why not",
+     "date": "2026-12-11"
+    },
+    {
+     "h": "d00e9909",
+     "kind": "feat",
+     "scope": "hud",
+     "text": "Skeleton form action bar and extra action meter",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "69bbb771",
+     "kind": "feat",
+     "scope": "loot",
+     "text": "Let locked players rerun raids and heroics as helpers",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "dafab44c",
+     "kind": "fix",
+     "scope": "",
+     "text": "Sync release/v0.45.9 into Voidsong hotfix",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "118eaaff",
+     "kind": "fix",
+     "scope": "pvp",
+     "text": "Keep the page-close forfeit off bare hosts and game.ts",
+     "date": "2026-12-14"
+    },
+    {
+     "h": "a43ccde6",
+     "kind": "fix",
+     "scope": "server",
+     "text": "Re-mint the character save warning to 288 KiB",
+     "date": "2026-12-13"
+    },
+    {
+     "h": "ea0b063a",
+     "kind": "fix",
+     "scope": "treasure",
+     "text": "Discount ink only by the selling quartermaster standing",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "ec610716",
+     "kind": "fix",
+     "scope": "treasure",
+     "text": "Keep the followed rarity off the set-aside marks on load",
+     "date": "2026-12-12"
+    },
+    {
+     "h": "39c5f08a",
+     "kind": "fix",
+     "scope": "treasure",
+     "text": "Bound the switch wait and stop calling set-aside maps unread",
+     "date": "2026-12-11"
+    },
+    {
+     "h": "1ad2cff4",
+     "kind": "fix",
+     "scope": "i18n",
+     "text": "Localize the Cartographer's Ink refusals",
+     "date": "2026-12-11"
+    },
+    {
+     "h": "e593acfb",
+     "kind": "fix",
+     "scope": "render",
+     "text": "Ride Tholaris's mirror tell on the real body",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "981e5949",
+     "kind": "fix",
+     "scope": "render",
+     "text": "Player-sized bone body for Ossenth's skeleton curse",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "e473b702",
+     "kind": "fix",
+     "scope": "render",
+     "text": "Spin Durgan's dazed stars round his drawn crown",
+     "date": "2026-12-09"
+    },
+    {
+     "h": "d40db527",
+     "kind": "fix",
+     "scope": "hud",
+     "text": "Move the Extra Action button off the character",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "571107a8",
+     "kind": "fix",
+     "scope": "render",
+     "text": "Prewarm Ossenth's skeleton rig and Grave Shade in rifts",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "e5b4768a",
+     "kind": "fix",
+     "scope": "hud",
+     "text": "Bone form bar pad, mobile and accessibility follow-ups",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "c4176b07",
+     "kind": "fix",
+     "scope": "render",
+     "text": "Release kit body refs on dispose and pin the void veil",
+     "date": "2026-12-08"
+    },
+    {
+     "h": "26bcbb0c",
+     "kind": "fix",
+     "scope": "loot",
+     "text": "Pay helpers only when they help an eligible player",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "d5be7c5e",
+     "kind": "fix",
+     "scope": "loot",
+     "text": "Address review on locked-out helpers",
+     "date": "2026-12-02"
+    },
+    {
+     "h": "16e64283",
+     "kind": "fix",
+     "scope": "sim",
+     "text": "Rejoin on the fortress courts and stairs, not outside the walls",
+     "date": "2026-12-01"
+    },
+    {
+     "h": "7fd5c530",
+     "kind": "fix",
+     "scope": "ui",
+     "text": "Show the full Perfected profile in the item tooltip",
+     "date": "2026-12-01"
+    },
+    {
+     "h": "4fe15114",
+     "kind": "fix",
+     "scope": "dev",
+     "text": "Let the god-mode loadout keep two legendary pieces",
+     "date": "2026-12-01"
+    },
+    {
+     "h": "060da267",
+     "kind": "fix",
+     "scope": "movement",
+     "text": "Opposing keys no longer hover and skip fall damage",
+     "date": "2026-11-20"
+    },
+    {
+     "h": "3ecdd643",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Stop re-explaining unbound accounts when others join",
+     "date": "2026-11-20"
+    },
+    {
+     "h": "1da69f3a",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Keep a reward celebration through unrelated refusals",
+     "date": "2026-11-20"
+    },
+    {
+     "h": "a1517d2e",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Only offer card moves and re-ask starts when the pair regroups",
+     "date": "2026-11-18"
+    },
+    {
+     "h": "ee61923c",
+     "kind": "fix",
+     "scope": "pvp",
+     "text": "A dropped connection no longer forfeits a world fight",
+     "date": "2026-11-18"
+    },
+    {
+     "h": "ca21ab91",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Make the summon refund token session independent",
+     "date": "2026-11-17"
+    },
+    {
+     "h": "62f23123",
+     "kind": "fix",
+     "scope": "ios",
+     "text": "Adopt scene lifecycle to prevent launch crashes",
+     "date": "2026-11-16"
+    },
+    {
+     "h": "cad2c13c",
+     "kind": "fix",
+     "scope": "referral",
+     "text": "Explain a refused card start only on the pair's own invite",
+     "date": "2026-11-12"
+    },
+    {
+     "h": "9290ef0f",
+     "kind": "fix",
+     "scope": "pvp",
+     "text": "End the fear DR ladder in immunity",
+     "date": "2026-11-12"
+    },
+    {
+     "h": "47f495fb",
+     "kind": "fix",
+     "scope": "ui",
+     "text": "Swallow the ghost click after a touch tap opens a window",
+     "date": "2026-11-10"
+    },
+    {
+     "h": "59a4a08b",
+     "kind": "fix",
+     "scope": "ui",
+     "text": "Keep touch windows intact when dragged and docked",
+     "date": "2026-11-08"
+    },
+    {
+     "h": "21a1ba86",
+     "kind": "fix",
+     "scope": "game",
+     "text": "Hold the automatic frame rate limit to 60 on iOS",
+     "date": "2026-11-06"
+    },
+    {
+     "h": "36412765",
+     "kind": "fix",
+     "scope": "membership",
+     "text": "Admit the courier vault leg in one ledger reservation",
+     "date": "2026-11-04"
+    },
+    {
+     "h": "368011fa",
+     "kind": "fix",
+     "scope": "i18n",
+     "text": "Fill non-Latin locales for the locked recharge line",
+     "date": "2026-11-04"
+    },
+    {
+     "h": "89edaa5f",
+     "kind": "fix",
+     "scope": "store",
+     "text": "Hide Manage subscription without a subscription",
+     "date": "2026-11-03"
+    },
+    {
+     "h": "1263c513",
+     "kind": "fix",
+     "scope": "store",
+     "text": "Keep Manage subscription behind the billing note",
+     "date": "2026-11-03"
+    },
+    {
+     "h": "e2351247",
+     "kind": "fix",
+     "scope": "store",
+     "text": "Keep the WOC Store window on screen at every UI scale",
+     "date": "2026-10-29"
+    },
+    {
+     "h": "d5dacc49",
+     "kind": "fix",
+     "scope": "store",
+     "text": "Close the review findings on the store window fit",
+     "date": "2026-10-29"
+    },
+    {
+     "h": "f30b4838",
+     "kind": "fix",
+     "scope": "pvp",
+     "text": "Hide flagged stealthers from strangers who could flag at will",
+     "date": "2026-10-28"
+    }
+   ]
   }
  ],
  "versions": [
@@ -58,51 +925,918 @@
    "branch": "release/v0.45.9",
    "declared_version": "0.45.8",
    "imminent": false,
-   "commits": 0,
-   "shown": 0,
-   "last_commit": "2026-11-05T16:22:23+13:00",
+   "commits": 232,
+   "shown": 123,
+   "last_commit": "2026-12-14T21:19:55+13:00",
    "sections": [
     {
      "key": "classes",
      "icon": "⚔️",
      "fr": "Classes & sorts",
      "en": "Classes & spells",
-     "items": []
+     "items": [
+      {
+       "h": "564fb04c",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Durgan's duel ring stands as a runic energy wall",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "0ad60a1e",
+       "kind": "feat",
+       "scope": "mage",
+       "text": "Rework Rimeneedle into a Winter's Chill setup spell",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "193edb9a",
+       "kind": "feat",
+       "scope": "mage",
+       "text": "Give Rimeneedle a token hit on a 2.2 sec cast",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "e4ae9f2d",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Tholaris copies wear his cast bar too",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "01fd8234",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Refund the summon cooldown when no one is moved",
+       "date": "2026-11-17"
+      }
+     ]
     },
     {
      "key": "metiers",
      "icon": "🔨",
      "fr": "Métiers & récolte",
      "en": "Professions & gathering",
-     "items": []
+     "items": [
+      {
+       "h": "ea98869c",
+       "kind": "feat",
+       "scope": "professions",
+       "text": "Make Crucible Perfecting worth its cost",
+       "date": "2026-12-01"
+      },
+      {
+       "h": "af890314",
+       "kind": "fix",
+       "scope": "loot",
+       "text": "Queue a Harvest press that lands during a status refresh",
+       "date": "2026-11-23"
+      },
+      {
+       "h": "262ada6d",
+       "kind": "fix",
+       "scope": "professions",
+       "text": "Refuse tool recharge when the material is locked",
+       "date": "2026-11-04"
+      }
+     ]
     },
     {
      "key": "donjons",
      "icon": "🐉",
      "fr": "Donjons, failles & boss",
      "en": "Dungeons, rifts & bosses",
-     "items": []
+     "items": [
+      {
+       "h": "095c6371",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Render target portraits for the boss kit adds",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "ccfce126",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Forge the Band of Transcendence through race quests",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "f2501f23",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Tholaris summons a void reflection of every player",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "6895f636",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Build the Riftforged Band end to end",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "9c007720",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Rewrite the Riftwright greeting for the Riftforged Band",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "da9cfa4d",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Riftforged Band foundation: ids, gem table and item defs",
+       "date": "2026-12-11"
+      },
+      {
+       "h": "50249d1e",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Riftforged Band instance mint, rebuild and load sanitizer",
+       "date": "2026-12-11"
+      },
+      {
+       "h": "e43aa639",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Reward the duel, free the skeleton, cap kits at five players",
+       "date": "2026-12-10"
+      },
+      {
+       "h": "d825f738",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Judge a thrown duel by activity, not damage",
+       "date": "2026-12-10"
+      },
+      {
+       "h": "beb4b8ef",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Standing tentacles, held corruption, boss Claw, closed duel ring",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "603b1d43",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Mavrok's Cinder Hail, meteors and a safe shelter",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "9630fcc6",
+       "kind": "feat",
+       "scope": "render",
+       "text": "Light the dark rift boss floors and the Depthmaw's arms",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "7570d716",
+       "kind": "feat",
+       "scope": "dev",
+       "text": "Add /dev riftboss to reach a kit boss floor",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "22201319",
+       "kind": "feat",
+       "scope": "render",
+       "text": "AAA VFX for the ranked-rift boss kits",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "0a4719e6",
+       "kind": "feat",
+       "scope": "hud",
+       "text": "Extra action button, duel frame and rift boss names",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "8cb1db54",
+       "kind": "feat",
+       "scope": "render",
+       "text": "Polish rift kit VFX after playtest captures",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "5d07a572",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Rank-gated kits for Kaelvyr, Zhyra, Ossenth and Mavrok",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "34fd8362",
+       "kind": "feat",
+       "scope": "render",
+       "text": "Raid-quality VFX for the phase-2 rift boss kits",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "5344e26e",
+       "kind": "feat",
+       "scope": "render",
+       "text": "AAA pass on the ranked-rift boss kit VFX",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "1fa406e9",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Second mechanics and playtest fixes for the rift boss kits",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "14dfbc5d",
+       "kind": "feat",
+       "scope": "render",
+       "text": "AAA kit VFX for the rift boss second mechanics",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "7a6bfda9",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Ranked-rift boss kits sim core and rift-only boss names",
+       "date": "2026-12-07"
+      },
+      {
+       "h": "839be244",
+       "kind": "feat",
+       "scope": "ui",
+       "text": "Call heroic and raid lockouts loot lockouts",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "529575a3",
+       "kind": "feat",
+       "scope": "deeds",
+       "text": "Give the helper titles the heroic Nythraxis crest",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "ab90654a",
+       "kind": "feat",
+       "scope": "rift",
+       "text": "Cap S-rank rifts at 3 floors",
+       "date": "2026-11-13"
+      },
+      {
+       "h": "fc68c77d",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Close release parity and browser regressions",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "6a43079a",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Update generated quest reward contracts",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "4c733953",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Clear three render and HUD guard hits in the boss kits",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "7a92bedf",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Close QA findings on the band rework",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "1f753c48",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Keep forge integration within v0.45.9 coordinator budgets",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "0c933357",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Cap the reflection collapse late, walk reflections, fresh duelists",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "39e17bcc",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Show item and quest names in the raid warning banner",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "30313592",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Close the band buyback double and treat band stats as derived",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "16d6ae50",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Close review findings on the Riftforged Band",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "0c41fe11",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Make a band sale final and gate transmute on Jewelcrafting",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "16ba78e7",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "The Riftforged Band can no longer be vendor-sold",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "4c1d333d",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Learned transmute patterns work forever",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "b1347e7b",
+       "kind": "fix",
+       "scope": "render",
+       "text": "Flood temple-kit rift floors in abyssal water",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "8f93a479",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Tholaris drops void shards from B and mirrors in the corners",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "80b04dda",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Mavrok's heat discharge always vents past its minimum",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "d8d0f227",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Krellun's tentacles wear the rift name Depthmaw Tentacle",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "a5167970",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Harden kit teardown for players leaving mid-mechanic",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "d06842d0",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Keep the capture script out of the CI screenshot cone",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "5c4cef82",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Keep Zhyra on the ceiling over a raised boss floor",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "375551fe",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Cap the solo heart hurl and settle kit edge cases",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "c03a135f",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Cap every rift run at five players at once",
+       "date": "2026-12-07"
+      },
+      {
+       "h": "f035aff9",
+       "kind": "fix",
+       "scope": "loot",
+       "text": "Thin boss items only by the helper share, never by group size",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "48a12345",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Send the rift floor when a rez lands a ghost on it",
+       "date": "2026-11-29"
+      },
+      {
+       "h": "4c212f1d",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Never land an accepted rez on a torn-down rift floor",
+       "date": "2026-11-29"
+      },
+      {
+       "h": "1bc45191",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Land a rez only on the player's own live rift floor",
+       "date": "2026-11-29"
+      },
+      {
+       "h": "ca5585c3",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Raise the S-rank legendary drop rate to 2.3%",
+       "date": "2026-11-13"
+      },
+      {
+       "h": "48c29300",
+       "kind": "fix",
+       "scope": "rift",
+       "text": "Keep the S lockpick cache payout at its pre-cap value",
+       "date": "2026-11-13"
+      },
+      {
+       "h": "2c1a4836",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Credit repeat Gravewyrm clears using owning dungeon",
+       "date": "2026-11-01"
+      }
+     ]
     },
     {
      "key": "monde",
      "icon": "🗺️",
      "fr": "Monde & quêtes",
      "en": "World & quests",
-     "items": []
+     "items": [
+      {
+       "h": "abeb8b51",
+       "kind": "fix",
+       "scope": "pet",
+       "text": "Stop pets pulling mobs during the glider quest run",
+       "date": "2026-11-17"
+      },
+      {
+       "h": "b384047c",
+       "kind": "fix",
+       "scope": "vendor",
+       "text": "Charge faction marks once per copy on count buys",
+       "date": "2026-10-12"
+      }
+     ]
     },
     {
      "key": "guilde",
      "icon": "🏰",
      "fr": "Guilde & social",
      "en": "Guild & social",
-     "items": []
+     "items": [
+      {
+       "h": "6a6d0292",
+       "kind": "feat",
+       "scope": "chat",
+       "text": "Link the exact item copy, resolved from the sender's bags",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "1d357072",
+       "kind": "feat",
+       "scope": "chat",
+       "text": "Teach new players how to pick a chat channel",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "4dfba0c3",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Resolve item links on a line sticky to guild or officer",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "142e5af9",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Never show whose entity a linked copy is bound to",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "95c6c4ce",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Clamp a stray [[ like any other character",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "68f00d49",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Keep the Band of Transcendence name on chat item links",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "4fd9c8d4",
+       "kind": "fix",
+       "scope": "hud",
+       "text": "Seat the extra action buttons above the chat box",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "b7249340",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Tighten channel teaching after review",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "35e214c8",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Keep switch confirmations visible; refresh screenshots",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "13444650",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Only an active battleground match allows a /bg switch",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "08985816",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Mount the channel label beside the input; tighten /channels",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "5044b427",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Print the first-Say tip after the player's own line",
+       "date": "2026-12-07"
+      },
+      {
+       "h": "fec39800",
+       "kind": "fix",
+       "scope": "chat",
+       "text": "Wait for social state before latching join hints",
+       "date": "2026-12-07"
+      },
+      {
+       "h": "c70f07c8",
+       "kind": "fix",
+       "scope": "social",
+       "text": "Show a logging-out player offline to friends and guild",
+       "date": "2026-12-01"
+      },
+      {
+       "h": "fd30dbac",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Stop the unprompted card-locked popup on party changes",
+       "date": "2026-11-12"
+      },
+      {
+       "h": "b9bba5b5",
+       "kind": "fix",
+       "scope": "gm",
+       "text": "A /visible off GM reads offline to friends, guild and name lookups",
+       "date": "2026-11-04"
+      }
+     ]
     },
     {
      "key": "confort",
      "icon": "⚙️",
      "fr": "Confort & technique",
      "en": "Comfort & technical",
-     "items": []
+     "items": [
+      {
+       "h": "0406f822",
+       "kind": "feat",
+       "scope": "rifts",
+       "text": "Rework Voidsong into a legendary healing mace",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "e0cc0722",
+       "kind": "feat",
+       "scope": "ui",
+       "text": "Tooltip use lines for the Riftforged Band reagents",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "249f144b",
+       "kind": "feat",
+       "scope": "factions",
+       "text": "Discount Cartographer's Ink by standing, stack maps to 20",
+       "date": "2026-12-11"
+      },
+      {
+       "h": "cccc34f1",
+       "kind": "feat",
+       "scope": "treasure",
+       "text": "Switch the followed map every 10 minutes, say why not",
+       "date": "2026-12-11"
+      },
+      {
+       "h": "d00e9909",
+       "kind": "feat",
+       "scope": "hud",
+       "text": "Skeleton form action bar and extra action meter",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "69bbb771",
+       "kind": "feat",
+       "scope": "loot",
+       "text": "Let locked players rerun raids and heroics as helpers",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "dafab44c",
+       "kind": "fix",
+       "scope": "",
+       "text": "Sync release/v0.45.9 into Voidsong hotfix",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "118eaaff",
+       "kind": "fix",
+       "scope": "pvp",
+       "text": "Keep the page-close forfeit off bare hosts and game.ts",
+       "date": "2026-12-14"
+      },
+      {
+       "h": "a43ccde6",
+       "kind": "fix",
+       "scope": "server",
+       "text": "Re-mint the character save warning to 288 KiB",
+       "date": "2026-12-13"
+      },
+      {
+       "h": "ea0b063a",
+       "kind": "fix",
+       "scope": "treasure",
+       "text": "Discount ink only by the selling quartermaster standing",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "ec610716",
+       "kind": "fix",
+       "scope": "treasure",
+       "text": "Keep the followed rarity off the set-aside marks on load",
+       "date": "2026-12-12"
+      },
+      {
+       "h": "39c5f08a",
+       "kind": "fix",
+       "scope": "treasure",
+       "text": "Bound the switch wait and stop calling set-aside maps unread",
+       "date": "2026-12-11"
+      },
+      {
+       "h": "1ad2cff4",
+       "kind": "fix",
+       "scope": "i18n",
+       "text": "Localize the Cartographer's Ink refusals",
+       "date": "2026-12-11"
+      },
+      {
+       "h": "e593acfb",
+       "kind": "fix",
+       "scope": "render",
+       "text": "Ride Tholaris's mirror tell on the real body",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "981e5949",
+       "kind": "fix",
+       "scope": "render",
+       "text": "Player-sized bone body for Ossenth's skeleton curse",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "e473b702",
+       "kind": "fix",
+       "scope": "render",
+       "text": "Spin Durgan's dazed stars round his drawn crown",
+       "date": "2026-12-09"
+      },
+      {
+       "h": "d40db527",
+       "kind": "fix",
+       "scope": "hud",
+       "text": "Move the Extra Action button off the character",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "571107a8",
+       "kind": "fix",
+       "scope": "render",
+       "text": "Prewarm Ossenth's skeleton rig and Grave Shade in rifts",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "e5b4768a",
+       "kind": "fix",
+       "scope": "hud",
+       "text": "Bone form bar pad, mobile and accessibility follow-ups",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "c4176b07",
+       "kind": "fix",
+       "scope": "render",
+       "text": "Release kit body refs on dispose and pin the void veil",
+       "date": "2026-12-08"
+      },
+      {
+       "h": "26bcbb0c",
+       "kind": "fix",
+       "scope": "loot",
+       "text": "Pay helpers only when they help an eligible player",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "d5be7c5e",
+       "kind": "fix",
+       "scope": "loot",
+       "text": "Address review on locked-out helpers",
+       "date": "2026-12-02"
+      },
+      {
+       "h": "16e64283",
+       "kind": "fix",
+       "scope": "sim",
+       "text": "Rejoin on the fortress courts and stairs, not outside the walls",
+       "date": "2026-12-01"
+      },
+      {
+       "h": "7fd5c530",
+       "kind": "fix",
+       "scope": "ui",
+       "text": "Show the full Perfected profile in the item tooltip",
+       "date": "2026-12-01"
+      },
+      {
+       "h": "4fe15114",
+       "kind": "fix",
+       "scope": "dev",
+       "text": "Let the god-mode loadout keep two legendary pieces",
+       "date": "2026-12-01"
+      },
+      {
+       "h": "060da267",
+       "kind": "fix",
+       "scope": "movement",
+       "text": "Opposing keys no longer hover and skip fall damage",
+       "date": "2026-11-20"
+      },
+      {
+       "h": "3ecdd643",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Stop re-explaining unbound accounts when others join",
+       "date": "2026-11-20"
+      },
+      {
+       "h": "1da69f3a",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Keep a reward celebration through unrelated refusals",
+       "date": "2026-11-20"
+      },
+      {
+       "h": "a1517d2e",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Only offer card moves and re-ask starts when the pair regroups",
+       "date": "2026-11-18"
+      },
+      {
+       "h": "ee61923c",
+       "kind": "fix",
+       "scope": "pvp",
+       "text": "A dropped connection no longer forfeits a world fight",
+       "date": "2026-11-18"
+      },
+      {
+       "h": "ca21ab91",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Make the summon refund token session independent",
+       "date": "2026-11-17"
+      },
+      {
+       "h": "62f23123",
+       "kind": "fix",
+       "scope": "ios",
+       "text": "Adopt scene lifecycle to prevent launch crashes",
+       "date": "2026-11-16"
+      },
+      {
+       "h": "cad2c13c",
+       "kind": "fix",
+       "scope": "referral",
+       "text": "Explain a refused card start only on the pair's own invite",
+       "date": "2026-11-12"
+      },
+      {
+       "h": "9290ef0f",
+       "kind": "fix",
+       "scope": "pvp",
+       "text": "End the fear DR ladder in immunity",
+       "date": "2026-11-12"
+      },
+      {
+       "h": "47f495fb",
+       "kind": "fix",
+       "scope": "ui",
+       "text": "Swallow the ghost click after a touch tap opens a window",
+       "date": "2026-11-10"
+      },
+      {
+       "h": "59a4a08b",
+       "kind": "fix",
+       "scope": "ui",
+       "text": "Keep touch windows intact when dragged and docked",
+       "date": "2026-11-08"
+      },
+      {
+       "h": "21a1ba86",
+       "kind": "fix",
+       "scope": "game",
+       "text": "Hold the automatic frame rate limit to 60 on iOS",
+       "date": "2026-11-06"
+      },
+      {
+       "h": "36412765",
+       "kind": "fix",
+       "scope": "membership",
+       "text": "Admit the courier vault leg in one ledger reservation",
+       "date": "2026-11-04"
+      },
+      {
+       "h": "368011fa",
+       "kind": "fix",
+       "scope": "i18n",
+       "text": "Fill non-Latin locales for the locked recharge line",
+       "date": "2026-11-04"
+      },
+      {
+       "h": "89edaa5f",
+       "kind": "fix",
+       "scope": "store",
+       "text": "Hide Manage subscription without a subscription",
+       "date": "2026-11-03"
+      },
+      {
+       "h": "1263c513",
+       "kind": "fix",
+       "scope": "store",
+       "text": "Keep Manage subscription behind the billing note",
+       "date": "2026-11-03"
+      },
+      {
+       "h": "e2351247",
+       "kind": "fix",
+       "scope": "store",
+       "text": "Keep the WOC Store window on screen at every UI scale",
+       "date": "2026-10-29"
+      },
+      {
+       "h": "d5dacc49",
+       "kind": "fix",
+       "scope": "store",
+       "text": "Close the review findings on the store window fit",
+       "date": "2026-10-29"
+      },
+      {
+       "h": "f30b4838",
+       "kind": "fix",
+       "scope": "pvp",
+       "text": "Hide flagged stealthers from strangers who could flag at will",
+       "date": "2026-10-28"
+      }
+     ]
     }
    ]
   },
