@@ -205,7 +205,7 @@
 
 <div class="wrap">
   <header class="page">
-    <p class="eyebrow" data-en="Class guide · Patch v0.45.8">Guide de classe · Patch v0.45.8</p>
+    <p class="eyebrow" data-en="Class guide · Patch v0.45.9">Guide de classe · Patch v0.45.9</p>
     <h1>Builds</h1>
     <p class="lede" data-en="Pick your class and role: the page gives you the talents to take (and why), the order of spells in combat, and the best gear in the game piece by piece, enchants included. All 27 specs are covered. Click an item, talent or spell to see its sheet without leaving the page.">Choisis ta classe et ton rôle : la page te donne les talents à prendre (et pourquoi), l'ordre des sorts en combat, et le meilleur équipement du jeu pièce par pièce, enchantements compris. Les 27 spécialisations sont couvertes. Clique sur un objet, un talent ou un sort pour voir sa fiche sans quitter la page.</p>
   </header>
@@ -241,7 +241,7 @@
 
 <script src="assets/nav.js"></script>
 <script src="assets/lang.js"></script>
-<script src="assets/version.js" data-version="v0.45.8" defer></script>
+<script src="assets/version.js" data-version="v0.45.9" defer></script>
 <script>
 // Builds recommandés par La Clauderie — rédigés à partir des vraies données
 // du patch (TALENTS.json / ABILITIES.json de la knowledge base). À réviser à
@@ -1133,27 +1133,28 @@ const BIS = {
         "twohand": false
        },
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
+        "name": "Voidsong, Grace of the Sundered Veil",
         "q": "legendary",
         "set": null,
         "stats": {
          "int": 25,
          "spi": 40,
-         "sta": 22
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
         },
         "w": {
          "min": 15,
          "max": 25,
-         "speed": 1.8,
-         "dagger": true
+         "speed": 1.8
         },
-        "sp": 25,
+        "sp": null,
         "id": "voidsong_dirk",
         "score": 92.6,
         "xclass": false,
         "slot": "mainhand",
         "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        },
@@ -2533,7 +2534,7 @@ const BIS = {
        "xclass": false,
        "slot": "neck",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        "Faille rang S : légendaire · 2 % par victoire"
        ],
        "twohand": false
       },
@@ -5363,27 +5364,28 @@ const BIS = {
         "twohand": false
        },
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
+        "name": "Voidsong, Grace of the Sundered Veil",
         "q": "legendary",
         "set": null,
         "stats": {
          "int": 25,
          "spi": 40,
-         "sta": 22
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
         },
         "w": {
          "min": 15,
          "max": 25,
-         "speed": 1.8,
-         "dagger": true
+         "speed": 1.8
         },
-        "sp": 25,
+        "sp": null,
         "id": "voidsong_dirk",
         "score": 92.6,
         "xclass": false,
         "slot": "mainhand",
         "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        }
@@ -6702,7 +6704,7 @@ const BIS = {
        "xclass": false,
        "slot": "neck",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        "Faille rang S : légendaire · 2 % par victoire"
        ],
        "twohand": false
       },
@@ -7357,31 +7359,6 @@ const BIS = {
       },
       "alts": [
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -7406,6 +7383,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        },
@@ -7471,27 +7474,30 @@ const BIS = {
        }
       ],
       "alt": {
-       "name": "Voidsong, Dirk of the Sundered Veil",
+       "name": "Heartwood of the Deathless Crown",
        "q": "legendary",
        "set": null,
        "stats": {
-        "int": 25,
-        "spi": 40,
-        "sta": 22
+        "spi": 43,
+        "sta": 23,
+        "int": 21
        },
        "w": {
-        "min": 15,
-        "max": 25,
-        "speed": 1.8,
-        "dagger": true
+        "min": 52,
+        "max": 85,
+        "speed": 3.2
        },
        "sp": 25,
-       "id": "voidsong_dirk",
-       "score": 92.6,
+       "id": "deathless_heartwood",
+       "score": 97.7,
        "xclass": false,
        "slot": "mainhand",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        {
+         "text": "Butin : Nythraxis, Scourge of Thornpeak · 3 %",
+         "ref": "mob|nythraxis_scourge_of_thornpeak",
+         "name": "Nythraxis, Scourge of Thornpeak"
+        }
        ],
        "twohand": false
       }
@@ -11599,31 +11605,6 @@ const BIS = {
       },
       "alts": [
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -11648,6 +11629,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        },
@@ -11713,27 +11720,30 @@ const BIS = {
        }
       ],
       "alt": {
-       "name": "Voidsong, Dirk of the Sundered Veil",
+       "name": "Heartwood of the Deathless Crown",
        "q": "legendary",
        "set": null,
        "stats": {
-        "int": 25,
-        "spi": 40,
-        "sta": 22
+        "spi": 43,
+        "sta": 23,
+        "int": 21
        },
        "w": {
-        "min": 15,
-        "max": 25,
-        "speed": 1.8,
-        "dagger": true
+        "min": 52,
+        "max": 85,
+        "speed": 3.2
        },
        "sp": 25,
-       "id": "voidsong_dirk",
-       "score": 92.6,
+       "id": "deathless_heartwood",
+       "score": 97.7,
        "xclass": false,
        "slot": "mainhand",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        {
+         "text": "Butin : Nythraxis, Scourge of Thornpeak · 3 %",
+         "ref": "mob|nythraxis_scourge_of_thornpeak",
+         "name": "Nythraxis, Scourge of Thornpeak"
+        }
        ],
        "twohand": false
       }
@@ -15876,27 +15886,28 @@ const BIS = {
         "twohand": false
        },
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
+        "name": "Voidsong, Grace of the Sundered Veil",
         "q": "legendary",
         "set": null,
         "stats": {
          "int": 25,
          "spi": 40,
-         "sta": 22
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
         },
         "w": {
          "min": 15,
          "max": 25,
-         "speed": 1.8,
-         "dagger": true
+         "speed": 1.8
         },
-        "sp": 25,
+        "sp": null,
         "id": "voidsong_dirk",
         "score": 92.6,
         "xclass": false,
         "slot": "mainhand",
         "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        },
@@ -17102,7 +17113,7 @@ const BIS = {
        "xclass": false,
        "slot": "neck",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        "Faille rang S : légendaire · 2 % par victoire"
        ],
        "twohand": false
       },
@@ -17769,31 +17780,6 @@ const BIS = {
       },
       "alts": [
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -17818,6 +17804,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        },
@@ -17883,27 +17895,30 @@ const BIS = {
        }
       ],
       "alt": {
-       "name": "Voidsong, Dirk of the Sundered Veil",
+       "name": "Heartwood of the Deathless Crown",
        "q": "legendary",
        "set": null,
        "stats": {
-        "int": 25,
-        "spi": 40,
-        "sta": 22
+        "spi": 43,
+        "sta": 23,
+        "int": 21
        },
        "w": {
-        "min": 15,
-        "max": 25,
-        "speed": 1.8,
-        "dagger": true
+        "min": 52,
+        "max": 85,
+        "speed": 3.2
        },
        "sp": 25,
-       "id": "voidsong_dirk",
-       "score": 92.6,
+       "id": "deathless_heartwood",
+       "score": 97.7,
        "xclass": false,
        "slot": "mainhand",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        {
+         "text": "Butin : Nythraxis, Scourge of Thornpeak · 3 %",
+         "ref": "mob|nythraxis_scourge_of_thornpeak",
+         "name": "Nythraxis, Scourge of Thornpeak"
+        }
        ],
        "twohand": false
       }
@@ -19984,31 +19999,6 @@ const BIS = {
         "twohand": true
        },
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -20033,6 +20023,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        }
@@ -22108,31 +22124,6 @@ const BIS = {
       },
       "alts": [
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -22157,6 +22148,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        },
@@ -22222,27 +22239,30 @@ const BIS = {
        }
       ],
       "alt": {
-       "name": "Voidsong, Dirk of the Sundered Veil",
+       "name": "Heartwood of the Deathless Crown",
        "q": "legendary",
        "set": null,
        "stats": {
-        "int": 25,
-        "spi": 40,
-        "sta": 22
+        "spi": 43,
+        "sta": 23,
+        "int": 21
        },
        "w": {
-        "min": 15,
-        "max": 25,
-        "speed": 1.8,
-        "dagger": true
+        "min": 52,
+        "max": 85,
+        "speed": 3.2
        },
        "sp": 25,
-       "id": "voidsong_dirk",
-       "score": 92.6,
+       "id": "deathless_heartwood",
+       "score": 97.7,
        "xclass": false,
        "slot": "mainhand",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        {
+         "text": "Butin : Nythraxis, Scourge of Thornpeak · 3 %",
+         "ref": "mob|nythraxis_scourge_of_thornpeak",
+         "name": "Nythraxis, Scourge of Thornpeak"
+        }
        ],
        "twohand": false
       }
@@ -24347,31 +24367,6 @@ const BIS = {
         "twohand": true
        },
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -24396,6 +24391,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        }
@@ -26544,31 +26565,6 @@ const BIS = {
         "twohand": true
        },
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -26593,6 +26589,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        }
@@ -28662,31 +28684,6 @@ const BIS = {
       },
       "alts": [
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -28711,6 +28708,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        },
@@ -28776,27 +28799,30 @@ const BIS = {
        }
       ],
       "alt": {
-       "name": "Voidsong, Dirk of the Sundered Veil",
+       "name": "Heartwood of the Deathless Crown",
        "q": "legendary",
        "set": null,
        "stats": {
-        "int": 25,
-        "spi": 40,
-        "sta": 22
+        "spi": 43,
+        "sta": 23,
+        "int": 21
        },
        "w": {
-        "min": 15,
-        "max": 25,
-        "speed": 1.8,
-        "dagger": true
+        "min": 52,
+        "max": 85,
+        "speed": 3.2
        },
        "sp": 25,
-       "id": "voidsong_dirk",
-       "score": 92.6,
+       "id": "deathless_heartwood",
+       "score": 97.7,
        "xclass": false,
        "slot": "mainhand",
        "src": [
-        "Faille rang S : légendaire · 0,3 % par victoire"
+        {
+         "text": "Butin : Nythraxis, Scourge of Thornpeak · 3 %",
+         "ref": "mob|nythraxis_scourge_of_thornpeak",
+         "name": "Nythraxis, Scourge of Thornpeak"
+        }
        ],
        "twohand": false
       }
@@ -30895,31 +30921,6 @@ const BIS = {
         "twohand": true
        },
        {
-        "name": "Voidsong, Dirk of the Sundered Veil",
-        "q": "legendary",
-        "set": null,
-        "stats": {
-         "int": 25,
-         "spi": 40,
-         "sta": 22
-        },
-        "w": {
-         "min": 15,
-         "max": 25,
-         "speed": 1.8,
-         "dagger": true
-        },
-        "sp": 25,
-        "id": "voidsong_dirk",
-        "score": 92.6,
-        "xclass": false,
-        "slot": "mainhand",
-        "src": [
-         "Faille rang S : légendaire · 0,3 % par victoire"
-        ],
-        "twohand": false
-       },
-       {
         "name": "Heartwood of the Deathless Crown",
         "q": "legendary",
         "set": null,
@@ -30944,6 +30945,32 @@ const BIS = {
           "ref": "mob|nythraxis_scourge_of_thornpeak",
           "name": "Nythraxis, Scourge of Thornpeak"
          }
+        ],
+        "twohand": false
+       },
+       {
+        "name": "Voidsong, Grace of the Sundered Veil",
+        "q": "legendary",
+        "set": null,
+        "stats": {
+         "int": 25,
+         "spi": 40,
+         "sta": 22,
+         "crit": 30,
+         "haste": 70
+        },
+        "w": {
+         "min": 15,
+         "max": 25,
+         "speed": 1.8
+        },
+        "sp": null,
+        "id": "voidsong_dirk",
+        "score": 92.6,
+        "xclass": false,
+        "slot": "mainhand",
+        "src": [
+         "Faille rang S : légendaire · 2 % par victoire"
         ],
         "twohand": false
        }
